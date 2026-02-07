@@ -1,0 +1,139 @@
+@media only screen and (min-width: 200px) and (max-width: 767px){
+    .hero-image {
+    min-height: 340px;
+    max-height: 340px;
+    }
+    .sDes{
+        font-size: 16px;
+        line-height: 150%;
+    }
+    .sTitle{
+        font-size: 12px;
+    }
+    .latestText{
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+    .viewAllBtn a{
+    font-size: 12px;
+    }
+    .newsLeftImage{
+    width: 100%;
+    height: 40vh;
+    }
+    .tdName{
+    font-size: 12px;
+    gap: 10px;
+    }
+    .technologyLeft{
+    width: 100%;
+    height: 40vh;
+    }
+    .tecDate{
+    font-size: 12px;
+    }
+    .tecText{
+    font-size: 16px;
+    line-height: 120%;
+    }
+    
+    .addTitle{
+        font-size: 16px;
+    }
+    .addTextBtnBox{
+        display: block; 
+    }
+    .addBox{
+    width: 100%;
+    height: 70vh;
+    }
+    .addBtn{
+        font-size: 10px;
+    }
+    .overlayDescription{
+        font-size: 18px;
+        font-weight: 400;
+
+    }
+     .overlayTitle{
+        font-size: 12px;
+     }
+     .overlayBtn{
+        font-size: 10px;
+        padding: 5px 10px;
+     }
+     .overlayTextDescription{
+        font-size: 16px;
+     }
+     .rightImageContainer img{
+        height: auto;
+     }
+     .leftTop a button{
+        margin-top: 1rem;
+     }
+     .copyRightSection{
+        display: flex;
+        font-size: 10px;
+     }
+    .leftBox img{
+    height: auto;
+    }
+    .podCastTime {
+    margin-bottom: 2rem;
+    }
+    .podDes{
+    font-size: 18px;
+    }
+    .podCastTime{
+    padding: 4px 8px;
+    font-size: 10px;
+    }
+    .desName{
+    font-size: 12px;
+    }
+    
+}
+@media only screen and (min-width: 200px) and (max-width: 767px){
+    .hero-image {
+    min-height: 240px;
+    max-height: 240px;
+    }
+    .health-btn{
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+}
+@media only screen and (min-width: 767px) and (max-width: 992px){
+    .addTextBtnBox{
+        display: block; 
+    }
+    .rightImageContainer img{
+        height: auto;
+    }
+    .rightBox img{
+    height: 370px;
+    }
+    .rightBox2 img{
+    height: 370px;
+    } 
+    
+
+}
+@media only screen and (min-width: 991px) and (max-width: 1200px){
+    .addBtn{
+        font-size: 14px;
+    }
+    .tecImageContainer1 img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    }
+
+}
+@media only screen and (min-width: 991px) and (max-width: 1245px){
+    .podDes{
+    font-size: 30px;
+    }
+}
+
